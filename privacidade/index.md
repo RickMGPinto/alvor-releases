@@ -1,13 +1,13 @@
 # Política de privacidade do Alvor
 
-*Última revisão: 18 de dezembro de 2026.*
+*Última revisão: 22 de dezembro de 2026.*
 
 O Alvor é uma app de widgets para o ecrã inicial. Mostra a hora, o tempo e os eventos do calendário. Não tem contas nem publicidade, e não usa ferramentas de estatística ou de seguimento.
 
 ## O que fica só no teu aparelho
 
 - **Calendário.** Se deres autorização, o Alvor lê os eventos dos próximos dias para os mostrar no widget. Os eventos nunca saem do aparelho.
-- **Definições dos widgets.** Temas, cores e opções ficam guardados apenas no aparelho. Não são incluídos em cópias de segurança na nuvem.
+- **Definições dos widgets.** Temas, cores e opções ficam guardados apenas no aparelho. Não são incluídos em cópias de segurança na nuvem. Se quiseres, podes guardar uma cópia num ficheiro, na pasta que escolheres; inclui a localidade escolhida à mão, mas não os eventos nem os calendários.
 - **Última posição conhecida.** A posição e o nome da localidade ficam guardados no aparelho. Servem para o widget continuar a mostrar o tempo quando a app está fechada.
 
 ## O que é enviado, e para onde
@@ -21,7 +21,7 @@ Para mostrar a previsão do tempo, o Alvor envia **coordenadas arredondadas a du
 | IPMA (api.ipma.pt) | Avisos meteorológicos em Portugal | Nada sobre ti: a lista de avisos é pública e igual para todos |
 | GitHub (github.com) | Só na versão instalada a partir do GitHub: procurar e transferir atualizações | Nada sobre ti: a lista de versões é pública e igual para todos |
 
-- **Localização exata ou aproximada.** O Alvor pede a localização e o Android deixa-te escolher entre exata e aproximada. A exata serve para acertar o nome da tua localidade: com a aproximada, o Android desloca a posição até 2 ou 3 km. Para a previsão, as coordenadas são sempre arredondadas como acima. O Alvor não liga o GPS para isto: usa a posição que o telemóvel já tem. Se preferires, podes escolher uma localidade à mão e a app deixa de usar a localização do aparelho.
+- **Localização exata ou aproximada.** O Alvor pede a localização e o Android deixa-te escolher entre exata e aproximada. A exata serve para acertar o nome da tua localidade: com a aproximada, o Android desloca a posição até 2 ou 3 km. Para a previsão, as coordenadas são sempre arredondadas como acima. O Alvor usa sobretudo a posição que o telemóvel já tem. Se for preciso uma mais recente, pede-a ao Android, que pode ligar o GPS durante alguns segundos; nunca o mantém ligado. Se preferires, podes escolher uma localidade à mão e a app deixa de usar a localização do aparelho.
 - **Nome da localidade.** Para mostrar o nome da tua localidade, o Alvor usa o serviço de geocodificação do próprio Android, que pode ser fornecido pela Google e recebe a posição tal como o Android a deu. Também podes fixar o nome que aparece no widget.
 - **O que estes serviços veem.** Como em qualquer ligação à internet, veem o endereço IP do aparelho. O Alvor não lhes envia nenhum identificador teu nem do aparelho.
 
