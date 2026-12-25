@@ -1,12 +1,13 @@
 # Política de privacidade do Alvor
 
-*Última revisão: 22 de dezembro de 2026.*
+*Última revisão: 25 de dezembro de 2026.*
 
 O Alvor é uma app de widgets para o ecrã inicial. Mostra a hora, o tempo e os eventos do calendário. Não tem contas nem publicidade, e não usa ferramentas de estatística ou de seguimento.
 
 ## O que fica só no teu aparelho
 
 - **Calendário.** Se deres autorização, o Alvor lê os eventos dos próximos dias para os mostrar no widget. Os eventos nunca saem do aparelho.
+- **Música a tocar (opcional).** Se deres o acesso às notificações, o Alvor pergunta ao Android que app está a tocar, o nome da música, o artista e a capa, para os mostrar no widget com os controlos. Não lê, não recebe e não guarda as tuas notificações, e nada disto sai do aparelho.
 - **Definições dos widgets.** Temas, cores e opções ficam guardados apenas no aparelho. Não são incluídos em cópias de segurança na nuvem. Se quiseres, podes guardar uma cópia num ficheiro, na pasta que escolheres; inclui a localidade escolhida à mão, mas não os eventos nem os calendários.
 - **Última posição conhecida.** A posição e o nome da localidade ficam guardados no aparelho. Servem para o widget continuar a mostrar o tempo quando a app está fechada.
 
@@ -37,6 +38,7 @@ Para mostrar a previsão do tempo, o Alvor envia **coordenadas arredondadas a du
 |---|---|---|
 | Localização (exata ou aproximada, à tua escolha) | Mostrar o tempo onde estás e o nome certo da localidade | Escolhes a localidade à mão |
 | Calendário | Mostrar os teus eventos no widget | O widget mostra só a hora e o tempo |
+| Acesso às notificações (opcional) | Leitor de música: o Android só diz o que está a tocar às apps com este acesso. O Alvor pede ao Android que não lhe entregue notificação nenhuma | O widget não mostra o leitor |
 | Alarmes exatos | Acertar o relógio do widget ao minuto | O relógio pode atrasar-se um pouco |
 | Internet | Obter a previsão | A previsão não aparece |
 
