@@ -22,6 +22,11 @@ Para mostrar a previsão do tempo, o Alvor envia **coordenadas arredondadas a du
 | IPMA (api.ipma.pt) | Avisos meteorológicos em Portugal | Nada sobre ti: a lista de avisos é pública e igual para todos |
 | AEMET (aemet.es) | Avisos meteorológicos em Espanha, só se o tempo que mostras for de lá | Nada sobre ti: a lista de avisos é pública e igual para todos |
 | INMET (apiprevmet3.inmet.gov.br) | Avisos meteorológicos no Brasil, só se o tempo que mostras for de lá | Nada sobre ti: a lista de avisos é pública e igual para todos |
+| NWS (api.weather.gov) | Avisos meteorológicos nos Estados Unidos, só se o tempo que mostras for de lá | Coordenadas arredondadas, para responder só com os avisos desse sítio |
+| ECCC (api.weather.gc.ca) | Avisos meteorológicos no Canadá, só se o tempo que mostras for de lá | Coordenadas arredondadas, para responder só com os avisos desse sítio |
+| DWD (maps.dwd.de) | Avisos meteorológicos na Alemanha, só se o tempo que mostras for de lá | Coordenadas arredondadas, para responder só com os avisos desse sítio |
+| GeoSphere Austria (warnungen.zamg.at) | Avisos meteorológicos na Áustria, só se o tempo que mostras for de lá | Coordenadas arredondadas, para responder só com os avisos desse sítio |
+| MET Norway (api.met.no) | Avisos meteorológicos na Noruega, só se o tempo que mostras for de lá | Coordenadas arredondadas, para responder só com os avisos desse sítio |
 | GitHub (github.com) | Só na versão instalada a partir do GitHub: procurar e transferir atualizações | Nada sobre ti: a lista de versões é pública e igual para todos |
 
 - **Localização exata ou aproximada.** O Alvor pede a localização e o Android deixa-te escolher entre exata e aproximada. A exata serve para acertar o nome da tua localidade: com a aproximada, o Android desloca a posição até 2 ou 3 km. Para a previsão, as coordenadas são sempre arredondadas como acima. O Alvor usa sobretudo a posição que o telemóvel já tem. Se for preciso uma mais recente, pede-a ao Android, que pode ligar o GPS durante alguns segundos; nunca o mantém ligado. Se preferires, podes escolher uma localidade à mão e a app deixa de usar a localização do aparelho.
