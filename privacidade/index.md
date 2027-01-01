@@ -1,3 +1,7 @@
+---
+title: "Política de privacidade do Alvor"
+---
+
 **Português** · [English](en/) · [Español](es/) · [Français](fr/) · [Deutsch](de/) · [Italiano](it/) · [한국어](ko/) · [日本語](ja/) · [繁體中文](zh-TW/)
 
 # Política de privacidade do Alvor
